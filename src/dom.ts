@@ -1,4 +1,5 @@
-import * as dom from "domhandler";
+import type * as dom from "domhandler";
+
 import { ElementType } from "htmlparser2";
 
 export type ElementOfName<Name extends string> = dom.Element & { name: Name };
